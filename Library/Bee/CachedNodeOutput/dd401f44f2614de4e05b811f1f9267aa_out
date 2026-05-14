@@ -1,1 +1,0 @@
-Packages\com.genies.avatar-sdk.client\Internal\UnityGltf\Runtime\Scripts\RenderPipelines\RoughRefractionFeature.cs(213,24): warning CS0809: Obsolete member 'RoughRefractionFeature.SetupRenderPasses(ScriptableRenderer, in RenderingData)' overrides non-obsolete member 'ScriptableRendererFeature.SetupRenderPasses(ScriptableRenderer, in RenderingData)'
