@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\script\\hospitaldialouge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\hospitaldialouge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|c:\\users\\l o q\\onedrive\\desktop\\fracture lab\\assets\\script\\xrayflowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\xrayflowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\script\\displaysetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\displaysetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\script\\notificationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\notificationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|c:\\users\\l o q\\onedrive\\desktop\\fracture lab\\assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\script\\npcspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\npcspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\CameraSwitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\CameraSwitch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\cursormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\cursormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\click.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\click.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01977A2B-0175-BB66-CCEB-D1DD2E6ED149}|Unity.StarterAssets.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\starter assets\\runtime\\thirdpersoncontroller\\scripts\\thirdpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01977A2B-0175-BB66-CCEB-D1DD2E6ED149}|Unity.StarterAssets.csproj|solutionrelative:assets\\starter assets\\runtime\\thirdpersoncontroller\\scripts\\thirdpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\fries and seagull\\interior 04e\\scene props\\scripts\\glowlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9686C1-4B75-2E82-D4CF-01A980BEE22D}|Assembly-CSharp.csproj|solutionrelative:assets\\fries and seagull\\interior 04e\\scene props\\scripts\\glowlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Library\\PackageCache\\com.unity.render-pipelines.universal@e1fa89d1f997\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@e1fa89d1f997\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B11493E-A848-09BA-9CA7-C3915B56F7BC}|Assembly-CSharp-Editor.csproj|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\assets\\tutorialinfo\\scripts\\editor\\readmeeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B11493E-A848-09BA-9CA7-C3915B56F7BC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\tutorialinfo\\scripts\\editor\\readmeeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Packages\\com.genies.avatar-sdk.client\\SDK Avatar\\Runtime\\Genies.Sdk.Avatar.asmdef||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Packages\\com.genies.avatar-sdk.client\\SDK Avatar\\Runtime\\Genies.Sdk.Avatar.asmdef||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\_Barking_Dog\\Common Scripts\\MouseLook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\_Barking_Dog\\Common Scripts\\MouseLook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\MovementToXrayRoom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\MovementToXrayRoom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XrayFlowManager.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\XrayFlowManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\XrayFlowManager.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\XrayFlowManager.cs",
+              "RelativeToolTip": "Assets\\Script\\XrayFlowManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T05:19:23.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameManager.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Script\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:48:15.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HospitalDialouge.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\HospitalDialouge.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\HospitalDialouge.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\HospitalDialouge.cs",
+              "RelativeToolTip": "Assets\\Script\\HospitalDialouge.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAIwIQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T13:23:24.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotificationManager.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\NotificationManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\NotificationManager.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\NotificationManager.cs",
+              "RelativeToolTip": "Assets\\Script\\NotificationManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:06:51.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DisplaySetup.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\DisplaySetup.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DisplaySetup.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\DisplaySetup.cs",
+              "RelativeToolTip": "Assets\\Script\\DisplaySetup.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T13:38:18.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MovementToXrayRoom.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\MovementToXrayRoom.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MovementToXrayRoom.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\MovementToXrayRoom.cs",
+              "RelativeToolTip": "Assets\\Script\\MovementToXrayRoom.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:07:20.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NPCSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\NPCSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\NPCSpawner.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\NPCSpawner.cs",
+              "RelativeToolTip": "Assets\\Script\\NPCSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T07:17:00.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "cursormanager.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\cursormanager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\cursormanager.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\cursormanager.cs",
+              "RelativeToolTip": "Assets\\Script\\cursormanager.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:03:51.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CameraSwitch.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\CameraSwitch.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CameraSwitch.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\CameraSwitch.cs",
+              "RelativeToolTip": "Assets\\Script\\CameraSwitch.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T13:34:38.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "click.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\click.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\click.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Script\\click.cs",
+              "RelativeToolTip": "Assets\\Script\\click.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:02:55.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ThirdPersonController.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
+              "RelativeDocumentMoniker": "Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
+              "RelativeToolTip": "Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAUwJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T12:19:10.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Genies.Sdk.Avatar.asmdef",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Packages\\com.genies.avatar-sdk.client\\SDK Avatar\\Runtime\\Genies.Sdk.Avatar.asmdef",
+              "RelativeDocumentMoniker": "Packages\\com.genies.avatar-sdk.client\\SDK Avatar\\Runtime\\Genies.Sdk.Avatar.asmdef",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Packages\\com.genies.avatar-sdk.client\\SDK Avatar\\Runtime\\Genies.Sdk.Avatar.asmdef",
+              "RelativeToolTip": "Packages\\com.genies.avatar-sdk.client\\SDK Avatar\\Runtime\\Genies.Sdk.Avatar.asmdef",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001874|",
+              "WhenOpened": "2026-04-07T15:17:26.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GlowLight.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Fries and Seagull\\Interior 04E\\Scene Props\\Scripts\\GlowLight.cs",
+              "RelativeDocumentMoniker": "Assets\\Fries and Seagull\\Interior 04E\\Scene Props\\Scripts\\GlowLight.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\Fries and Seagull\\Interior 04E\\Scene Props\\Scripts\\GlowLight.cs",
+              "RelativeToolTip": "Assets\\Fries and Seagull\\Interior 04E\\Scene Props\\Scripts\\GlowLight.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T14:44:29.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReadmeEditor.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "RelativeToolTip": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAMwDoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T14:42:54.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdditionalLightsShadowCasterPass.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Library\\PackageCache\\com.unity.render-pipelines.universal@e1fa89d1f997\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@e1fa89d1f997\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Library\\PackageCache\\com.unity.render-pipelines.universal@e1fa89d1f997\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e1fa89d1f997\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "ViewState": "AgIAAJwBAAAAAAAAAAAMwKsBAABXAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:34:34.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MouseLook.cs",
+              "DocumentMoniker": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\_Barking_Dog\\Common Scripts\\MouseLook.cs",
+              "RelativeDocumentMoniker": "Assets\\_Barking_Dog\\Common Scripts\\MouseLook.cs",
+              "ToolTip": "C:\\Users\\L O Q\\OneDrive\\Desktop\\Fracture lab\\Assets\\_Barking_Dog\\Common Scripts\\MouseLook.cs",
+              "RelativeToolTip": "Assets\\_Barking_Dog\\Common Scripts\\MouseLook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:26:45.801Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
